@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What's Your Short</title>
+<style>
+:root{--bg:#faf6f0;--card:#fff;--ink:#231a14;--dim:#6f6259;--line:#e6dccf;--acc:#9a4d0c;--on:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#17120f;--card:#221b16;--ink:#f3ebe2;--dim:#b3a598;--line:#3a2f27;--acc:#e59a4c;--on:#1b120a}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:560px;margin:0 auto;padding:20px 16px 40px}
+h1{font-size:1.6rem;line-height:1.2;margin:0 0 16px}
+body{background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22360%22%20height%3D%22520%22%3E%3Cg%20transform%3D%22translate%2880%20110%29%20rotate%28-10%29%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-opacity%3D%22.55%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M-34%20-18H34L0%2018Z%22%20fill%3D%22%23e8436f%22%20stroke%3D%22none%22/%3E%3Cpath%20d%3D%22M-48%20-34H48L0%2018ZM0%2018V70M-26%2070H26%22/%3E%3Cpath%20d%3D%22M-8%204L30%20-48%22/%3E%3Ccircle%20cx%3D%22-6%22%20cy%3D%220%22%20r%3D%228%22%20fill%3D%22%238fae3a%22%20stroke%3D%22none%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28270%20200%29%20rotate%289%29%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-opacity%3D%22.55%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M-25%20-20L-21%2058H21L25%20-20Z%22%20fill%3D%22%23f08a24%22%20stroke%3D%22none%22/%3E%3Cpath%20d%3D%22M-30%20-55L-23%2062H23L30%20-55M8%2020L26%20-78%22/%3E%3Ccircle%20cx%3D%22-28%22%20cy%3D%22-52%22%20r%3D%2217%22%20fill%3D%22%23f5b52e%22%20stroke%3D%22%23ffe29a%22/%3E%3Crect%20x%3D%22-14%22%20y%3D%22-4%22%20width%3D%2218%22%20height%3D%2218%22%20rx%3D%224%22/%3E%3Crect%20x%3D%220%22%20y%3D%2224%22%20width%3D%2217%22%20height%3D%2217%22%20rx%3D%224%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28100%20390%29%20rotate%288%29%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-opacity%3D%22.55%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M-25%20-20L-21%2058H21L25%20-20Z%22%20fill%3D%22%232fae8f%22%20stroke%3D%22none%22/%3E%3Cpath%20d%3D%22M-30%20-55L-23%2062H23L30%20-55M8%2020L26%20-78%22/%3E%3Ccircle%20cx%3D%22-28%22%20cy%3D%22-52%22%20r%3D%2217%22%20fill%3D%22%23f5b52e%22%20stroke%3D%22%23ffe29a%22/%3E%3Crect%20x%3D%22-14%22%20y%3D%22-4%22%20width%3D%2218%22%20height%3D%2218%22%20rx%3D%224%22/%3E%3Crect%20x%3D%220%22%20y%3D%2224%22%20width%3D%2217%22%20height%3D%2217%22%20rx%3D%224%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28280%20440%29%20rotate%28-9%29%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-opacity%3D%22.55%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M-34%20-18H34L0%2018Z%22%20fill%3D%22%23a45ad6%22%20stroke%3D%22none%22/%3E%3Cpath%20d%3D%22M-48%20-34H48L0%2018ZM0%2018V70M-26%2070H26%22/%3E%3Cpath%20d%3D%22M-8%204L30%20-48%22/%3E%3Ccircle%20cx%3D%22-6%22%20cy%3D%220%22%20r%3D%228%22%20fill%3D%22%238fae3a%22%20stroke%3D%22none%22/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(160deg,#2a0f3d,#6b1d4c 55%,#b8502e) fixed;color:#fff}
+h1,h2,#out>.dim,main>p.dim{color:#fff;text-shadow:0 1px 6px #000}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<style>
+[hidden]{display:none!important}#back{margin-bottom:12px;position:sticky;top:8px}
+#picks{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+button{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;cursor:pointer}
+button[aria-pressed=true]{background:var(--acc);color:var(--on);border-color:var(--acc);font-weight:600}
+article{color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-top:10px}
+h2{font-size:1.2rem;margin:24px 0 0}h3{margin:0;font-size:1.05rem}
+article p{margin:4px 0}.dim{color:var(--dim)}a{color:var(--acc);font-weight:600}
+</style>
+<button id="back" hidden>← Back</button>
+<h1 id="title">What sort of drink do you want?</h1>
+<div id="picks"></div>
+<section id="out" aria-live="polite"><p class="dim">Tap a drink to see what goes with it.</p></section>
+<p class="dim">A single measure here is 25 ml. For over-18s; please drink sensibly and never before driving or flying.</p>
+</main>
+<script>
+// Each mix: [name, what to add, how to make it]
+const D={
+"Brandy":[["Brandy & ginger ale","100 ml ginger ale","Over ice, squeeze of lime."],["Brandy & cola","100 ml cola","Tall glass with ice."],["Brandy & soda","75 ml soda water","Over ice, stir once."],["Brandy Alexander","25 ml dark cocoa liqueur, 25 ml cream","Shake with ice, strain, dust with nutmeg."],["Sidecar","20 ml orange liqueur, 20 ml lemon juice","Use 50 ml brandy. Shake and strain."]],
+"Whisky":[["Whisky & ginger ale","100 ml ginger ale","Over ice with a lemon wedge."],["Whisky & soda","75 ml soda water","Over ice in a tall glass."],["Whisky & cola","100 ml cola","Over ice."],["Old Fashioned","1 tsp sugar syrup, 2 dashes aromatic bitters","Use 50 ml whisky. Stir with ice, orange peel."],["Whisky sour","25 ml lemon juice, 15 ml sugar syrup","Use 50 ml whisky. Shake hard with ice."]],
+"Vodka":[["Vodka & tonic","100 ml tonic","Over ice with lime."],["Vodka & orange","100 ml orange juice","Over ice, stir."],["Vodka & cranberry","100 ml cranberry juice","Over ice with lime."],["Moscow Mule","100 ml ginger beer, 10 ml lime","Over plenty of ice."],["Espresso Martini","25 ml coffee liqueur, 25 ml espresso","Use 50 ml vodka. Shake hard, strain."]],
+"Gin":[["Gin & tonic","100 ml tonic","Lots of ice, lime or lemon."],["Gin & bitter lemon","100 ml bitter lemon","Over ice."],["Tom Collins","25 ml lemon, 15 ml sugar syrup, soda","Use 50 ml gin. Build over ice, top with soda."],["Negroni","25 ml sweet red vermouth, 25 ml red bitter aperitif","Stir over ice, orange slice."]],
+"Rum":[["Rum & cola","100 ml cola, 10 ml lime","Over ice."],["Dark rum & ginger beer","100 ml ginger beer","Over ice, lime wedge."],["Daiquiri","25 ml lime, 15 ml sugar syrup","Use 50 ml white rum. Shake and strain."],["Mojito","Mint, 25 ml lime, 15 ml sugar syrup, soda","Use 50 ml white rum. Press mint gently, add ice, top up."]],
+"Tequila":[["Tequila & grapefruit soda","100 ml grapefruit soda","Salted rim, lime."],["Margarita","25 ml orange liqueur, 25 ml lime","Use 50 ml tequila. Shake, salted rim."],["Tequila Sunrise","100 ml orange juice, 10 ml grenadine","Use 50 ml tequila. Pour grenadine last so it sinks."],["Classic shot","Salt and a lime wedge","Salt, shot, lime."]]};
+// Pairings per mix: [cheese, snack]
+const P={
+"Brandy & ginger ale":["Aged Cheddar","Candied pecans"],"Brandy & cola":["Smoked Gouda","Salted peanuts"],"Brandy & soda":["Comté","Roasted almonds"],"Brandy Alexander":["Mascarpone on shortbread","Dark chocolate"],"Sidecar":["Brie","Dried apricots"],
+"Whisky & ginger ale":["Mature Cheddar","Apple slices and pork scratchings"],"Whisky & soda":["Gruyère","Oatcakes"],"Whisky & cola":["Smoked Cheddar","Barbecue crisps"],"Old Fashioned":["Aged Gouda","Candied walnuts"],"Whisky sour":["Manchego","Honey-roast nuts"],
+"Vodka & tonic":["Goat's cheese","Cucumber and smoked salmon bites"],"Vodka & orange":["Havarti","Pretzels"],"Vodka & cranberry":["Camembert","Turkey and cranberry crostini"],"Moscow Mule":["Pepper Jack","Wasabi peas"],"Espresso Martini":["Parmesan shards","Chocolate truffles"],
+"Gin & tonic":["Goat's cheese","Green olives"],"Gin & bitter lemon":["Feta","Marinated olives and flatbread"],"Tom Collins":["Wensleydale","Cucumber crackers"],"Negroni":["Parmesan","Salami and salted crisps"],
+"Rum & cola":["Monterey Jack","Tortilla chips"],"Dark rum & ginger beer":["Red Leicester","Spiced cashews"],"Daiquiri":["Mild Gouda","Coconut prawns"],"Mojito":["Halloumi","Plantain chips"],
+"Tequila & grapefruit soda":["Cotija or feta","Chilli-lime peanuts"],"Margarita":["Queso fresco","Nachos and guacamole"],"Tequila Sunrise":["Mild Cheddar","Mango with chilli"],"Classic shot":["Manchego","Spicy corn nuts"]};
+// By bottle: [bottle, mixer, garnish, cheese, snack]
+const B={
+"Brandy":[["Courvoisier VS","Ginger ale","Orange slice","Aged Cheddar","Candied pecans"],["Rémy Martin VSOP","Chilled soda water","Orange twist","Comté","Dried figs"],["Hennessy VS","Ginger beer","Lime wedge","Smoked Gouda","Spiced cashews"],["Martell VS","Light tonic water","Grapefruit peel","Brie","Dried apricots"],["St-Rémy","Cola","Lemon slice","Red Leicester","Salted peanuts"]],
+"Whisky":[["Jameson","Ginger ale","Lime wedge","Mature Cheddar","Apple slices"],["Glenfiddich 12","A splash of still water","None","Gruyère","Oatcakes"],["Laphroaig 10","Soda water","Lemon twist","Blue cheese","Dark chocolate"],["Maker's Mark","Cola","Orange slice","Smoked Cheddar","Barbecue crisps"],["Monkey Shoulder","Ginger ale","Orange peel","Aged Gouda","Candied walnuts"],["Nikka From the Barrel","Soda water, highball style","Lemon peel","Comté","Rice crackers"]],
+"Vodka":[["Absolut","Soda water","Lime wedge","Havarti","Pretzels"],["Grey Goose","Light tonic water","Lemon twist","Brie","Green olives"],["Belvedere","Soda water","Pink grapefruit slice","Goat's cheese","Smoked salmon bites"],["Smirnoff","Lemonade","Lime wedge","Mild Cheddar","Salted crisps"],["Żubrówka bison grass","Cloudy apple juice","Apple slice","Camembert","Cinnamon almonds"],["Ketel One","Ginger beer","Mint and lime","Pepper Jack","Wasabi peas"]],
+"Gin":[["Hendrick's","Fever-Tree Indian tonic","Cucumber and cracked black pepper","Goat's cheese","Cucumber crackers"],["Tanqueray London Dry","Fever-Tree Indian tonic","Lime wedge","Mature Cheddar","Salted almonds"],["Bombay Sapphire","Fever-Tree light tonic","Lemon peel","Feta","Marinated olives"],["Roku","Fever-Tree Indian tonic","Thin slices of fresh ginger","Cream cheese","Wasabi peas"],["Gin Mare","Fever-Tree Mediterranean tonic","Rosemary sprig","Manchego","Olives and flatbread"],["Malfy Rosa","Fever-Tree Mediterranean tonic","Pink grapefruit slice","Ricotta on crostini","Prosciutto"],["Whitley Neill Rhubarb & Ginger","Ginger ale","Orange slice","Wensleydale","Ginger biscuits"],["Monkey 47","Schweppes or plain Indian tonic","Grapefruit peel","Gruyère","Charcuterie"]],
+"Rum":[["Bacardí Carta Blanca","Soda water","Lime and mint","Mild Gouda","Coconut prawns"],["Havana Club 7","Cola","Lime wedge","Manchego","Plantain chips"],["Kraken Black Spiced","Ginger beer","Lime wedge","Red Leicester","Spiced cashews"],["Mount Gay Eclipse","Ginger ale","Orange slice","Monterey Jack","Tortilla chips"],["Appleton Estate Signature","Ginger beer","Orange peel","Smoked Cheddar","Jerk chicken bites"]],
+"Tequila":[["Olmeca Altos Plata","Pink grapefruit soda","Salt rim and grapefruit","Feta","Chilli-lime peanuts"],["Patrón Silver","Soda water and lime","Lime wheel","Queso fresco","Guacamole and chips"],["Don Julio Reposado","Ginger ale","Orange slice","Manchego","Spicy corn nuts"],["Cazadores Reposado","Ginger beer","Lime wedge","Pepper Jack","Nachos"],["El Jimador Blanco","Lemonade","Cucumber slice","Mild Cheddar","Mango with chilli"]]};
+const picks=document.getElementById('picks'),out=document.getElementById('out'),back=document.getElementById('back'),title=document.getElementById('title');
+const yt=q=>`<a target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=${encodeURIComponent(q)}">Watch on YouTube</a>`;
+const card=(n,lines,cheese,snack,q)=>`<article><h3>${n}</h3>${lines}<p>Cheese: ${cheese}<br>Snack: ${snack}</p>${yt(q)}</article>`;
+function show(s){
+ picks.hidden=!!s;back.hidden=!s;
+ title.textContent=s?s+' drinks':'What sort of drink do you want?';
+ out.innerHTML=!s?'<p class="dim">Tap a drink to see what goes with it.</p>':
+  '<h2>By bottle</h2>'+B[s].map(([n,m,g,c,k])=>card(n,`<p>Mixer: ${m}<br>Garnish: ${g}</p>`,c,k,n+' perfect serve')).join('')+
+  '<h2>Mixers and cocktails</h2>'+D[s].map(([n,a,h])=>card(n,`<p>Add: ${a}</p><p class="dim">${h}</p>`,P[n][0],P[n][1],'how to make '+n)).join('');
+ scrollTo(0,0);
+}
+const route=()=>{const k=location.hash.slice(1);show(D[k]?k:null)};
+for(const s in D){const b=document.createElement('button');b.textContent=s;b.onclick=()=>{location.hash=s;show(s)};picks.appendChild(b)}
+back.onclick=()=>{location.hash='';show(null)};
+addEventListener('hashchange',route);
+route();
+</script>
+</body>
+</html>
